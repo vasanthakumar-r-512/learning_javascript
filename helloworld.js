@@ -1,0 +1,1 @@
+console.log("HEllo world i'm the way of pro in js")
